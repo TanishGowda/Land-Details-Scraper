@@ -1,0 +1,1421 @@
+2025-10-17 11:41:49,736 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 11:41:49,736 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 11:41:51,023 - INFO - Page loaded successfully
+2025-10-17 11:41:51,130 - ERROR - Error filling form for document 1: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='DocNo'][2]"}
+  (Session info: chrome=141.0.7390.67); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae45060f]
+	(No symbol) [0x0x7ff7ae4a8854]
+	(No symbol) [0x0x7ff7ae4a8b1c]
+	(No symbol) [0x0x7ff7ae4fc927]
+	(No symbol) [0x0x7ff7ae4d126f]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:41:51,130 - ERROR - Failed to fill form for document 1
+2025-10-17 11:41:51,262 - ERROR - Error filling form for document 2: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='DocNo'][2]"}
+  (Session info: chrome=141.0.7390.67); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae45060f]
+	(No symbol) [0x0x7ff7ae4a8854]
+	(No symbol) [0x0x7ff7ae4a8b1c]
+	(No symbol) [0x0x7ff7ae4fc927]
+	(No symbol) [0x0x7ff7ae4d126f]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:41:51,262 - ERROR - Failed to fill form for document 2
+2025-10-17 11:41:51,345 - ERROR - Error filling form for document 3: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='DocNo'][2]"}
+  (Session info: chrome=141.0.7390.67); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae45060f]
+	(No symbol) [0x0x7ff7ae4a8854]
+	(No symbol) [0x0x7ff7ae4a8b1c]
+	(No symbol) [0x0x7ff7ae4fc927]
+	(No symbol) [0x0x7ff7ae4d126f]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:41:51,345 - ERROR - Failed to fill form for document 3
+2025-10-17 11:41:51,434 - ERROR - Error filling form for document 4: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='DocNo'][2]"}
+  (Session info: chrome=141.0.7390.67); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae45060f]
+	(No symbol) [0x0x7ff7ae4a8854]
+	(No symbol) [0x0x7ff7ae4a8b1c]
+	(No symbol) [0x0x7ff7ae4fc927]
+	(No symbol) [0x0x7ff7ae4d126f]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:41:51,434 - ERROR - Failed to fill form for document 4
+2025-10-17 11:41:51,508 - ERROR - Error filling form for document 5: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='DocNo'][2]"}
+  (Session info: chrome=141.0.7390.67); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae45060f]
+	(No symbol) [0x0x7ff7ae4a8854]
+	(No symbol) [0x0x7ff7ae4a8b1c]
+	(No symbol) [0x0x7ff7ae4fc927]
+	(No symbol) [0x0x7ff7ae4d126f]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:41:51,509 - ERROR - Failed to fill form for document 5
+2025-10-17 11:41:51,509 - WARNING - No data to save
+2025-10-17 11:41:53,622 - INFO - Browser closed
+2025-10-17 11:45:31,319 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 11:45:31,320 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 11:45:32,157 - INFO - Page loaded successfully
+2025-10-17 11:45:32,290 - ERROR - Error filling form for document 1: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='DocNo'][2]"}
+  (Session info: chrome=141.0.7390.67); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae45060f]
+	(No symbol) [0x0x7ff7ae4a8854]
+	(No symbol) [0x0x7ff7ae4a8b1c]
+	(No symbol) [0x0x7ff7ae4fc927]
+	(No symbol) [0x0x7ff7ae4d126f]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:45:32,290 - ERROR - Failed to fill form for document 1
+2025-10-17 11:45:32,381 - ERROR - Error filling form for document 2: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='DocNo'][2]"}
+  (Session info: chrome=141.0.7390.67); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae45060f]
+	(No symbol) [0x0x7ff7ae4a8854]
+	(No symbol) [0x0x7ff7ae4a8b1c]
+	(No symbol) [0x0x7ff7ae4fc927]
+	(No symbol) [0x0x7ff7ae4d126f]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:45:32,381 - ERROR - Failed to fill form for document 2
+2025-10-17 11:45:32,462 - ERROR - Error filling form for document 3: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='DocNo'][2]"}
+  (Session info: chrome=141.0.7390.67); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae45060f]
+	(No symbol) [0x0x7ff7ae4a8854]
+	(No symbol) [0x0x7ff7ae4a8b1c]
+	(No symbol) [0x0x7ff7ae4fc927]
+	(No symbol) [0x0x7ff7ae4d126f]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:45:32,462 - ERROR - Failed to fill form for document 3
+2025-10-17 11:45:32,536 - ERROR - Error filling form for document 4: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='DocNo'][2]"}
+  (Session info: chrome=141.0.7390.67); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae45060f]
+	(No symbol) [0x0x7ff7ae4a8854]
+	(No symbol) [0x0x7ff7ae4a8b1c]
+	(No symbol) [0x0x7ff7ae4fc927]
+	(No symbol) [0x0x7ff7ae4d126f]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:45:32,537 - ERROR - Failed to fill form for document 4
+2025-10-17 11:45:32,610 - ERROR - Error filling form for document 5: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='DocNo'][2]"}
+  (Session info: chrome=141.0.7390.67); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae45060f]
+	(No symbol) [0x0x7ff7ae4a8854]
+	(No symbol) [0x0x7ff7ae4a8b1c]
+	(No symbol) [0x0x7ff7ae4fc927]
+	(No symbol) [0x0x7ff7ae4d126f]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:45:32,611 - ERROR - Failed to fill form for document 5
+2025-10-17 11:45:32,611 - WARNING - No data to save
+2025-10-17 11:45:34,724 - INFO - Browser closed
+2025-10-17 11:50:10,235 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 11:50:10,235 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 11:50:11,306 - INFO - Page loaded successfully
+2025-10-17 11:50:11,330 - ERROR - Error filling form for document 1: Could not find document number and year fields
+2025-10-17 11:50:11,331 - ERROR - Failed to fill form for document 1
+2025-10-17 11:50:11,343 - ERROR - Error filling form for document 2: Could not find document number and year fields
+2025-10-17 11:50:11,344 - ERROR - Failed to fill form for document 2
+2025-10-17 11:50:11,355 - ERROR - Error filling form for document 3: Could not find document number and year fields
+2025-10-17 11:50:11,356 - ERROR - Failed to fill form for document 3
+2025-10-17 11:50:11,367 - ERROR - Error filling form for document 4: Could not find document number and year fields
+2025-10-17 11:50:11,369 - ERROR - Failed to fill form for document 4
+2025-10-17 11:50:11,380 - ERROR - Error filling form for document 5: Could not find document number and year fields
+2025-10-17 11:50:11,380 - ERROR - Failed to fill form for document 5
+2025-10-17 11:50:11,381 - WARNING - No data to save
+2025-10-17 11:50:13,511 - INFO - Browser closed
+2025-10-17 11:54:40,255 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 11:54:40,255 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 11:54:41,195 - INFO - Page loaded successfully
+2025-10-17 11:54:41,206 - INFO - Total input elements found: 107
+2025-10-17 11:54:41,364 - INFO - Input 0: id=capflag, name=capflag, type=hidden, class=
+2025-10-17 11:54:41,395 - INFO - Input 1: id=currentLang, name=, type=hidden, class=
+2025-10-17 11:54:41,424 - INFO - Input 2: id=getrdurl, name=getrdurl, type=hidden, class=
+2025-10-17 11:54:41,452 - INFO - Input 3: id=resendStatus, name=, type=hidden, class=
+2025-10-17 11:54:41,474 - INFO - Input 4: id=currentLang, name=, type=hidden, class=
+2025-10-17 11:54:41,501 - INFO - Input 5: id=mobileNumber, name=, type=hidden, class=
+2025-10-17 11:54:41,529 - INFO - Input 6: id=mobileotp, name=, type=hidden, class=
+2025-10-17 11:54:41,554 - INFO - Input 7: id=UserId, name=, type=hidden, class=
+2025-10-17 11:54:41,573 - INFO - Input 8: id=enrollmentId, name=enrollmentId, type=hidden, class=
+2025-10-17 11:54:41,606 - INFO - Input 9: id=ccMobileNo, name=ccMobileNo, type=hidden, class=
+2025-10-17 11:54:41,623 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 11:54:41,731 - INFO - Strategy 2: Found 7 input fields before district dropdown
+2025-10-17 11:54:41,731 - INFO - Using Strategy 2 with 7 fields
+2025-10-17 11:54:41,731 - INFO - Filling document number: 1
+2025-10-17 11:54:41,739 - ERROR - Error filling form for document 1: Message: invalid element state
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae49dbf6]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:54:41,739 - ERROR - Failed to fill form for document 1
+2025-10-17 11:54:41,787 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 11:54:41,880 - INFO - Strategy 2: Found 7 input fields before district dropdown
+2025-10-17 11:54:41,880 - INFO - Using Strategy 2 with 7 fields
+2025-10-17 11:54:41,880 - INFO - Filling document number: 2
+2025-10-17 11:54:41,897 - ERROR - Error filling form for document 2: Message: invalid element state
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae49dbf6]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:54:41,897 - ERROR - Failed to fill form for document 2
+2025-10-17 11:54:41,902 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 11:54:42,015 - INFO - Strategy 2: Found 7 input fields before district dropdown
+2025-10-17 11:54:42,015 - INFO - Using Strategy 2 with 7 fields
+2025-10-17 11:54:42,015 - INFO - Filling document number: 3
+2025-10-17 11:54:42,030 - ERROR - Error filling form for document 3: Message: invalid element state
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae49dbf6]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:54:42,030 - ERROR - Failed to fill form for document 3
+2025-10-17 11:54:42,052 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 11:54:42,132 - INFO - Strategy 2: Found 7 input fields before district dropdown
+2025-10-17 11:54:42,132 - INFO - Using Strategy 2 with 7 fields
+2025-10-17 11:54:42,132 - INFO - Filling document number: 4
+2025-10-17 11:54:42,147 - ERROR - Error filling form for document 4: Message: invalid element state
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae49dbf6]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:54:42,147 - ERROR - Failed to fill form for document 4
+2025-10-17 11:54:42,183 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 11:54:42,281 - INFO - Strategy 2: Found 7 input fields before district dropdown
+2025-10-17 11:54:42,281 - INFO - Using Strategy 2 with 7 fields
+2025-10-17 11:54:42,281 - INFO - Filling document number: 5
+2025-10-17 11:54:42,296 - ERROR - Error filling form for document 5: Message: invalid element state
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae49dbf6]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 11:54:42,298 - ERROR - Failed to fill form for document 5
+2025-10-17 11:54:42,298 - WARNING - No data to save
+2025-10-17 11:54:44,430 - INFO - Browser closed
+2025-10-17 11:57:46,483 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 11:57:46,483 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 11:57:47,723 - INFO - Page loaded successfully
+2025-10-17 11:57:47,745 - INFO - Total input elements found: 107
+2025-10-17 11:57:47,798 - INFO - Input 0: id=capflag, name=capflag, type=hidden, class=
+2025-10-17 11:57:47,843 - INFO - Input 1: id=currentLang, name=, type=hidden, class=
+2025-10-17 11:57:47,871 - INFO - Input 2: id=getrdurl, name=getrdurl, type=hidden, class=
+2025-10-17 11:57:47,898 - INFO - Input 3: id=resendStatus, name=, type=hidden, class=
+2025-10-17 11:57:47,923 - INFO - Input 4: id=currentLang, name=, type=hidden, class=
+2025-10-17 11:57:47,942 - INFO - Input 5: id=mobileNumber, name=, type=hidden, class=
+2025-10-17 11:57:47,974 - INFO - Input 6: id=mobileotp, name=, type=hidden, class=
+2025-10-17 11:57:47,998 - INFO - Input 7: id=UserId, name=, type=hidden, class=
+2025-10-17 11:57:48,025 - INFO - Input 8: id=enrollmentId, name=enrollmentId, type=hidden, class=
+2025-10-17 11:57:48,051 - INFO - Input 9: id=ccMobileNo, name=ccMobileNo, type=hidden, class=
+2025-10-17 11:57:48,065 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 11:57:48,152 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 11:57:48,191 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 11:57:48,191 - ERROR - Error filling form for document 1: Could not find document number and year fields. Found 1 fields.
+2025-10-17 11:57:48,191 - ERROR - Failed to fill form for document 1
+2025-10-17 11:57:48,213 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 11:57:48,306 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 11:57:48,373 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 11:57:48,373 - ERROR - Error filling form for document 2: Could not find document number and year fields. Found 1 fields.
+2025-10-17 11:57:48,373 - ERROR - Failed to fill form for document 2
+2025-10-17 11:57:48,373 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 11:57:48,452 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 11:57:48,503 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 11:57:48,503 - ERROR - Error filling form for document 3: Could not find document number and year fields. Found 1 fields.
+2025-10-17 11:57:48,503 - ERROR - Failed to fill form for document 3
+2025-10-17 11:57:48,529 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 11:57:48,616 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 11:57:48,667 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 11:57:48,668 - ERROR - Error filling form for document 4: Could not find document number and year fields. Found 1 fields.
+2025-10-17 11:57:48,668 - ERROR - Failed to fill form for document 4
+2025-10-17 11:57:48,678 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 11:57:48,750 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 11:57:48,822 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 11:57:48,822 - ERROR - Error filling form for document 5: Could not find document number and year fields. Found 1 fields.
+2025-10-17 11:57:48,822 - ERROR - Failed to fill form for document 5
+2025-10-17 11:57:48,822 - WARNING - No data to save
+2025-10-17 11:57:50,968 - INFO - Browser closed
+2025-10-17 11:59:30,983 - ERROR - Fatal error in scraper: EOF when reading a line
+2025-10-17 11:59:40,942 - ERROR - Fatal error in scraper: EOF when reading a line
+2025-10-17 12:01:08,325 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 12:01:08,326 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 12:01:10,039 - INFO - Page loaded successfully
+2025-10-17 12:01:10,060 - INFO - Total input elements found: 107
+2025-10-17 12:01:10,126 - INFO - Input 0: id=capflag, name=capflag, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:01:10,166 - INFO - Input 1: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:01:10,204 - INFO - Input 2: id=getrdurl, name=getrdurl, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:01:10,249 - INFO - Input 3: id=resendStatus, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:01:10,289 - INFO - Input 4: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:01:10,325 - INFO - Input 5: id=mobileNumber, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:01:10,358 - INFO - Input 6: id=mobileotp, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:01:10,395 - INFO - Input 7: id=UserId, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:01:10,433 - INFO - Input 8: id=enrollmentId, name=enrollmentId, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:01:10,469 - INFO - Input 9: id=ccMobileNo, name=ccMobileNo, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:01:10,479 - INFO - Inputs with maxlength=6: 8
+2025-10-17 12:01:10,507 - INFO - Maxlength6 Input 0: id=passwordCitizen1, name=passwordCitizen1, type=password, displayed=False, enabled=True
+2025-10-17 12:01:10,537 - INFO - Maxlength6 Input 1: id=citizenEnterOtp, name=citizenEnterOtp, type=text, displayed=False, enabled=True
+2025-10-17 12:01:10,563 - INFO - Maxlength6 Input 2: id=pincode, name=pincode, type=text, displayed=False, enabled=True
+2025-10-17 12:01:10,588 - INFO - Maxlength6 Input 3: id=otp, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:01:10,613 - INFO - Maxlength6 Input 4: id=userotp, name=userotp, type=password, displayed=False, enabled=True
+2025-10-17 12:01:10,637 - INFO - Maxlength6 Input 5: id=enterOTPId, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:01:10,663 - INFO - Maxlength6 Input 6: id=otpdataIdNew, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:01:10,688 - INFO - Maxlength6 Input 7: id=DocNo, name=DocNo, type=text, displayed=True, enabled=True
+2025-10-17 12:01:10,719 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:01:10,788 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:01:10,837 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:01:10,889 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:01:10,889 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:01:10,889 - INFO - Filling document number: 1
+2025-10-17 12:01:11,292 - INFO - Filling year: 2025
+2025-10-17 12:01:13,844 - INFO - Form filled for document 1/2025
+2025-10-17 12:02:58,107 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 12:02:58,107 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 12:02:59,132 - INFO - Page loaded successfully
+2025-10-17 12:02:59,151 - INFO - Total input elements found: 107
+2025-10-17 12:02:59,209 - INFO - Input 0: id=capflag, name=capflag, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:02:59,265 - INFO - Input 1: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:02:59,307 - INFO - Input 2: id=getrdurl, name=getrdurl, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:02:59,348 - INFO - Input 3: id=resendStatus, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:02:59,383 - INFO - Input 4: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:02:59,409 - INFO - Input 5: id=mobileNumber, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:02:59,454 - INFO - Input 6: id=mobileotp, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:02:59,492 - INFO - Input 7: id=UserId, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:02:59,525 - INFO - Input 8: id=enrollmentId, name=enrollmentId, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:02:59,559 - INFO - Input 9: id=ccMobileNo, name=ccMobileNo, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:02:59,576 - INFO - Inputs with maxlength=6: 8
+2025-10-17 12:02:59,595 - INFO - Maxlength6 Input 0: id=passwordCitizen1, name=passwordCitizen1, type=password, displayed=False, enabled=True
+2025-10-17 12:02:59,628 - INFO - Maxlength6 Input 1: id=citizenEnterOtp, name=citizenEnterOtp, type=text, displayed=False, enabled=True
+2025-10-17 12:02:59,655 - INFO - Maxlength6 Input 2: id=pincode, name=pincode, type=text, displayed=False, enabled=True
+2025-10-17 12:02:59,681 - INFO - Maxlength6 Input 3: id=otp, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:02:59,708 - INFO - Maxlength6 Input 4: id=userotp, name=userotp, type=password, displayed=False, enabled=True
+2025-10-17 12:02:59,729 - INFO - Maxlength6 Input 5: id=enterOTPId, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:02:59,770 - INFO - Maxlength6 Input 6: id=otpdataIdNew, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:02:59,802 - INFO - Maxlength6 Input 7: id=DocNo, name=DocNo, type=text, displayed=True, enabled=True
+2025-10-17 12:02:59,814 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:02:59,896 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:02:59,956 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:03:00,020 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:03:00,021 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:03:00,021 - INFO - Filling document number: 1
+2025-10-17 12:03:00,408 - INFO - Filling year: 2025
+2025-10-17 12:03:02,902 - INFO - Form filled for document 1/2025
+2025-10-17 12:04:09,509 - WARNING - Timeout waiting for results for document 1
+2025-10-17 12:04:09,540 - WARNING - Could not reset form: Message: element not interactable
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae4a9dc3]
+	(No symbol) [0x0x7ff7ae49b7c8]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 12:04:11,562 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:04:11,654 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:04:11,726 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:04:11,804 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:04:11,804 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:04:11,805 - INFO - Filling document number: 2
+2025-10-17 12:04:12,171 - INFO - Filling year: 2025
+2025-10-17 12:04:14,636 - INFO - Form filled for document 2/2025
+2025-10-17 12:04:46,908 - WARNING - Timeout waiting for results for document 2
+2025-10-17 12:04:46,941 - WARNING - Could not reset form: Message: element not interactable
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae4a9dc3]
+	(No symbol) [0x0x7ff7ae49b7c8]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 12:04:48,969 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:04:49,067 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:04:49,134 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:04:49,191 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:04:49,191 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:04:49,191 - INFO - Filling document number: 3
+2025-10-17 12:04:49,556 - INFO - Filling year: 2025
+2025-10-17 12:04:52,027 - INFO - Form filled for document 3/2025
+2025-10-17 12:05:20,797 - WARNING - Timeout waiting for results for document 3
+2025-10-17 12:05:20,826 - WARNING - Could not reset form: Message: element not interactable
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae4a9dc3]
+	(No symbol) [0x0x7ff7ae49b7c8]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 12:05:22,851 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:05:22,920 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:05:22,984 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:05:23,049 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:05:23,049 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:05:23,049 - INFO - Filling document number: 4
+2025-10-17 12:05:23,406 - INFO - Filling year: 2025
+2025-10-17 12:05:25,854 - INFO - Form filled for document 4/2025
+2025-10-17 12:05:47,645 - WARNING - Timeout waiting for results for document 4
+2025-10-17 12:05:47,679 - WARNING - Could not reset form: Message: element not interactable
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae4a9dc3]
+	(No symbol) [0x0x7ff7ae49b7c8]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 12:05:49,680 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:05:49,762 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:05:49,815 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:05:49,850 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:05:49,850 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:05:49,850 - INFO - Filling document number: 5
+2025-10-17 12:05:50,218 - INFO - Filling year: 2025
+2025-10-17 12:05:52,666 - INFO - Form filled for document 5/2025
+2025-10-17 12:06:24,952 - WARNING - Timeout waiting for results for document 5
+2025-10-17 12:06:24,952 - WARNING - No data to save
+2025-10-17 12:06:27,098 - INFO - Browser closed
+2025-10-17 12:11:38,640 - ERROR - Fatal error in scraper: EOF when reading a line
+2025-10-17 12:26:37,833 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 12:26:37,833 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 12:26:39,025 - INFO - Page loaded successfully
+2025-10-17 12:27:26,863 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/54e136e42a0d5697afe4f21d5ba7b6e7
+2025-10-17 12:27:40,745 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 12:27:40,745 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 12:27:41,709 - INFO - Page loaded successfully
+2025-10-17 12:27:50,059 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/e5b049ffe0fb1e9267aff1a15a0a14cd
+2025-10-17 12:28:10,867 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 12:28:10,868 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 12:28:12,902 - INFO - Page loaded successfully
+2025-10-17 12:28:12,920 - INFO - Total input elements found: 107
+2025-10-17 12:28:12,997 - INFO - Input 0: id=capflag, name=capflag, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:28:13,051 - INFO - Input 1: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:28:13,094 - INFO - Input 2: id=getrdurl, name=getrdurl, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:28:13,132 - INFO - Input 3: id=resendStatus, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:28:13,169 - INFO - Input 4: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:28:13,196 - INFO - Input 5: id=mobileNumber, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:28:13,230 - INFO - Input 6: id=mobileotp, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:28:13,266 - INFO - Input 7: id=UserId, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:28:13,310 - INFO - Input 8: id=enrollmentId, name=enrollmentId, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:28:13,347 - INFO - Input 9: id=ccMobileNo, name=ccMobileNo, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:28:13,347 - INFO - Inputs with maxlength=6: 8
+2025-10-17 12:28:13,386 - INFO - Maxlength6 Input 0: id=passwordCitizen1, name=passwordCitizen1, type=password, displayed=False, enabled=True
+2025-10-17 12:28:13,412 - INFO - Maxlength6 Input 1: id=citizenEnterOtp, name=citizenEnterOtp, type=text, displayed=False, enabled=True
+2025-10-17 12:28:13,436 - INFO - Maxlength6 Input 2: id=pincode, name=pincode, type=text, displayed=False, enabled=True
+2025-10-17 12:28:13,466 - INFO - Maxlength6 Input 3: id=otp, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:28:13,492 - INFO - Maxlength6 Input 4: id=userotp, name=userotp, type=password, displayed=False, enabled=True
+2025-10-17 12:28:13,522 - INFO - Maxlength6 Input 5: id=enterOTPId, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:28:13,555 - INFO - Maxlength6 Input 6: id=otpdataIdNew, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:28:13,587 - INFO - Maxlength6 Input 7: id=DocNo, name=DocNo, type=text, displayed=True, enabled=True
+2025-10-17 12:28:13,599 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:28:13,678 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:28:13,744 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:28:13,796 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:28:13,796 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:28:13,797 - INFO - Filling document number: 1
+2025-10-17 12:28:14,190 - INFO - Filling year: 2025
+2025-10-17 12:28:16,656 - INFO - Form filled for document 1/2025
+2025-10-17 12:28:29,488 - INFO - Found land_detail div, extracting data...
+2025-10-17 12:28:29,624 - INFO - Extracted data: {'Document_Number': '1/2025', 'Tahsildar_Joint_Registrar_Office': '', 'Seller': '', 'Buyer': '', 'Survey_No_Sub_Division_No': '', 'Extent_Transacted_Ac_Gts': '', 'Date_of_Registration': '02-Jan-2025', 'Scraped_At': '2025-10-17 12:28:29'}
+2025-10-17 12:28:29,624 - WARNING - No data found for document 1
+2025-10-17 12:28:29,668 - WARNING - Could not reset form: Message: element not interactable
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae4a9dc3]
+	(No symbol) [0x0x7ff7ae49b7c8]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 12:28:31,680 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:28:31,770 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:28:31,829 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:28:31,874 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:28:31,875 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:28:31,875 - INFO - Filling document number: 2
+2025-10-17 12:28:32,228 - INFO - Filling year: 2025
+2025-10-17 12:28:34,680 - INFO - Form filled for document 2/2025
+2025-10-17 12:28:46,146 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/fe78c49048593ccb3bc48fad1e596594
+2025-10-17 12:28:50,209 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001D2CCC53410>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/fe78c49048593ccb3bc48fad1e596594
+2025-10-17 12:30:13,715 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 12:30:13,715 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 12:30:14,885 - INFO - Page loaded successfully
+2025-10-17 12:30:43,354 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 12:30:43,354 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 12:30:44,421 - INFO - Page loaded successfully
+2025-10-17 12:30:44,475 - INFO - Total input elements found: 107
+2025-10-17 12:30:44,632 - INFO - Input 0: id=capflag, name=capflag, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:30:44,714 - INFO - Input 1: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:30:44,790 - INFO - Input 2: id=getrdurl, name=getrdurl, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:30:44,878 - INFO - Input 3: id=resendStatus, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:30:44,948 - INFO - Input 4: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:30:45,017 - INFO - Input 5: id=mobileNumber, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:30:45,088 - INFO - Input 6: id=mobileotp, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:30:45,200 - INFO - Input 7: id=UserId, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:30:45,290 - INFO - Input 8: id=enrollmentId, name=enrollmentId, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:30:45,367 - INFO - Input 9: id=ccMobileNo, name=ccMobileNo, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:30:45,385 - INFO - Inputs with maxlength=6: 8
+2025-10-17 12:30:45,458 - INFO - Maxlength6 Input 0: id=passwordCitizen1, name=passwordCitizen1, type=password, displayed=False, enabled=True
+2025-10-17 12:30:45,513 - INFO - Maxlength6 Input 1: id=citizenEnterOtp, name=citizenEnterOtp, type=text, displayed=False, enabled=True
+2025-10-17 12:30:45,568 - INFO - Maxlength6 Input 2: id=pincode, name=pincode, type=text, displayed=False, enabled=True
+2025-10-17 12:30:45,628 - INFO - Maxlength6 Input 3: id=otp, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:30:45,681 - INFO - Maxlength6 Input 4: id=userotp, name=userotp, type=password, displayed=False, enabled=True
+2025-10-17 12:30:45,738 - INFO - Maxlength6 Input 5: id=enterOTPId, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:30:45,796 - INFO - Maxlength6 Input 6: id=otpdataIdNew, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:30:45,855 - INFO - Maxlength6 Input 7: id=DocNo, name=DocNo, type=text, displayed=True, enabled=True
+2025-10-17 12:30:45,891 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:30:46,053 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:30:46,151 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:30:46,265 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:30:46,265 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:30:46,265 - INFO - Filling document number: 1
+2025-10-17 12:30:46,715 - INFO - Filling year: 2025
+2025-10-17 12:30:49,280 - INFO - Form filled for document 1/2025
+2025-10-17 12:51:08,157 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 12:51:08,158 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 12:51:10,486 - INFO - Page loaded successfully
+2025-10-17 12:51:10,508 - INFO - Total input elements found: 107
+2025-10-17 12:51:10,691 - INFO - Input 0: id=capflag, name=capflag, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:51:10,728 - INFO - Input 1: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:51:10,756 - INFO - Input 2: id=getrdurl, name=getrdurl, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:51:10,802 - INFO - Input 3: id=resendStatus, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:51:10,838 - INFO - Input 4: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:51:10,873 - INFO - Input 5: id=mobileNumber, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:51:10,906 - INFO - Input 6: id=mobileotp, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:51:10,947 - INFO - Input 7: id=UserId, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:51:10,986 - INFO - Input 8: id=enrollmentId, name=enrollmentId, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:51:11,018 - INFO - Input 9: id=ccMobileNo, name=ccMobileNo, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 12:51:11,022 - INFO - Inputs with maxlength=6: 8
+2025-10-17 12:51:11,058 - INFO - Maxlength6 Input 0: id=passwordCitizen1, name=passwordCitizen1, type=password, displayed=False, enabled=True
+2025-10-17 12:51:11,089 - INFO - Maxlength6 Input 1: id=citizenEnterOtp, name=citizenEnterOtp, type=text, displayed=False, enabled=True
+2025-10-17 12:51:11,117 - INFO - Maxlength6 Input 2: id=pincode, name=pincode, type=text, displayed=False, enabled=True
+2025-10-17 12:51:11,146 - INFO - Maxlength6 Input 3: id=otp, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:51:11,173 - INFO - Maxlength6 Input 4: id=userotp, name=userotp, type=password, displayed=False, enabled=True
+2025-10-17 12:51:11,202 - INFO - Maxlength6 Input 5: id=enterOTPId, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:51:11,230 - INFO - Maxlength6 Input 6: id=otpdataIdNew, name=, type=password, displayed=False, enabled=True
+2025-10-17 12:51:11,261 - INFO - Maxlength6 Input 7: id=DocNo, name=DocNo, type=text, displayed=True, enabled=True
+2025-10-17 12:51:11,283 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:51:11,385 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:51:11,449 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:51:11,516 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:51:11,516 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:51:11,516 - INFO - Filling document number: 1
+2025-10-17 12:51:11,889 - INFO - Filling year: 2025
+2025-10-17 12:51:14,395 - INFO - Form filled for document 1/2025
+2025-10-17 12:51:27,245 - INFO - Found results container using selector: id = land_detail
+2025-10-17 12:51:27,265 - INFO - Found 13 column divs
+2025-10-17 12:51:27,279 - INFO - Column 0: 'Registered Document Details'
+2025-10-17 12:51:27,293 - INFO - Column 1: 'Document No.'
+2025-10-17 12:51:27,302 - INFO - Column 2: '1/2025'
+2025-10-17 12:51:27,307 - INFO - Column 3: 'Tahsildar & Joint Registrar Office'
+2025-10-17 12:51:27,316 - INFO - Column 4: 'Kotepally'
+2025-10-17 12:51:27,320 - INFO - Column 5: 'Seller'
+2025-10-17 12:51:27,332 - INFO - Column 6: 'RAMAVATH RAMESH NAYAK'
+2025-10-17 12:51:27,338 - INFO - Column 7: 'Buyer'
+2025-10-17 12:51:27,345 - INFO - Column 8: 'RAMAVATH PREM NAYAK'
+2025-10-17 12:51:27,353 - INFO - Column 9: 'Survey No./ Sub-Division No.'
+2025-10-17 12:51:27,375 - INFO - Column 11: 'Extent Transacted (Ac.Gts)'
+2025-10-17 12:51:27,381 - INFO - Column 12: '1.0000'
+2025-10-17 12:51:27,401 - INFO - Processing: 'Registered Document Details' -> 'Document No.'
+2025-10-17 12:51:27,415 - INFO - Processing: '1/2025' -> 'Tahsildar & Joint Registrar Office'
+2025-10-17 12:51:27,422 - INFO - Processing: 'Kotepally' -> 'Seller'
+2025-10-17 12:51:27,438 - INFO - Processing: 'RAMAVATH RAMESH NAYAK' -> 'Buyer'
+2025-10-17 12:51:27,455 - INFO - Processing: 'RAMAVATH PREM NAYAK' -> 'Survey No./ Sub-Division No.'
+2025-10-17 12:51:27,505 - INFO - Found 8 strong tags
+2025-10-17 12:51:27,600 - INFO - Final extracted data: {'Document_Number': '1/2025', 'Tahsildar_Joint_Registrar_Office': '', 'Seller': '', 'Buyer': '', 'Survey_No_Sub_Division_No': '', 'Extent_Transacted_Ac_Gts': '', 'Date_of_Registration': '02-Jan-2025', 'Scraped_At': '2025-10-17 12:51:27'}
+2025-10-17 12:51:27,600 - WARNING - No data found for document 1
+2025-10-17 12:51:27,622 - WARNING - Could not reset form: Message: element not interactable
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae4a9dc3]
+	(No symbol) [0x0x7ff7ae49b7c8]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 12:51:29,654 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:51:29,729 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:51:29,832 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:51:29,874 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:51:29,874 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:51:29,874 - INFO - Filling document number: 2
+2025-10-17 12:51:30,236 - INFO - Filling year: 2025
+2025-10-17 12:51:32,666 - INFO - Form filled for document 2/2025
+2025-10-17 12:51:47,589 - INFO - Found results container using selector: id = land_detail
+2025-10-17 12:51:47,599 - INFO - Found 13 column divs
+2025-10-17 12:51:47,606 - INFO - Column 0: 'Registered Document Details'
+2025-10-17 12:51:47,610 - INFO - Column 1: 'Document No.'
+2025-10-17 12:51:47,617 - INFO - Column 2: '2/2025'
+2025-10-17 12:51:47,624 - INFO - Column 3: 'Tahsildar & Joint Registrar Office'
+2025-10-17 12:51:47,629 - INFO - Column 4: 'Kotepally'
+2025-10-17 12:51:47,640 - INFO - Column 5: 'Principal'
+2025-10-17 12:51:47,640 - INFO - Column 6: 'RAVI KIRAN NAVATH'
+2025-10-17 12:51:47,654 - INFO - Column 7: 'Attorney'
+2025-10-17 12:51:47,661 - INFO - Column 8: 'NAVATHU SRINIVAS'
+2025-10-17 12:51:47,665 - INFO - Column 9: 'Survey No./ Sub-Division No.'
+2025-10-17 12:51:47,674 - INFO - Column 10: '100/3/2'
+2025-10-17 12:51:47,679 - INFO - Column 11: 'Extent Transacted (Ac.Gts)'
+2025-10-17 12:51:47,689 - INFO - Column 12: '1.2000'
+2025-10-17 12:51:47,699 - INFO - Processing: 'Registered Document Details' -> 'Document No.'
+2025-10-17 12:51:47,709 - INFO - Processing: '2/2025' -> 'Tahsildar & Joint Registrar Office'
+2025-10-17 12:51:47,729 - INFO - Processing: 'Kotepally' -> 'Principal'
+2025-10-17 12:51:47,744 - INFO - Processing: 'RAVI KIRAN NAVATH' -> 'Attorney'
+2025-10-17 12:51:47,759 - INFO - Processing: 'NAVATHU SRINIVAS' -> 'Survey No./ Sub-Division No.'
+2025-10-17 12:51:47,776 - INFO - Processing: '100/3/2' -> 'Extent Transacted (Ac.Gts)'
+2025-10-17 12:51:47,800 - INFO - Found 8 strong tags
+2025-10-17 12:51:47,915 - INFO - Final extracted data: {'Document_Number': '2/2025', 'Tahsildar_Joint_Registrar_Office': '', 'Seller': '', 'Buyer': '', 'Survey_No_Sub_Division_No': '', 'Extent_Transacted_Ac_Gts': '', 'Date_of_Registration': '03-Jan-2025', 'Scraped_At': '2025-10-17 12:51:47'}
+2025-10-17 12:51:47,916 - WARNING - No data found for document 2
+2025-10-17 12:51:47,929 - WARNING - Could not reset form: Message: element not interactable
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae4a9dc3]
+	(No symbol) [0x0x7ff7ae49b7c8]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 12:51:49,954 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 12:51:50,034 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 12:51:50,092 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 12:51:50,135 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 12:51:50,135 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 12:51:50,135 - INFO - Filling document number: 3
+2025-10-17 12:51:50,489 - INFO - Filling year: 2025
+2025-10-17 12:51:52,921 - INFO - Form filled for document 3/2025
+2025-10-17 12:52:04,214 - INFO - Found results container using selector: id = land_detail
+2025-10-17 12:52:04,230 - INFO - Found 13 column divs
+2025-10-17 12:52:04,238 - INFO - Column 0: 'Registered Document Details'
+2025-10-17 12:52:04,247 - INFO - Column 1: 'Document No.'
+2025-10-17 12:52:04,252 - INFO - Column 2: '3/2025'
+2025-10-17 12:52:04,260 - INFO - Column 3: 'Tahsildar & Joint Registrar Office'
+2025-10-17 12:52:04,268 - INFO - Column 4: 'Kotepally'
+2025-10-17 12:52:04,269 - INFO - Column 5: 'Seller'
+2025-10-17 12:52:04,281 - INFO - Column 6: 'BYAGARI CHANDRAIAH'
+2025-10-17 12:52:04,286 - INFO - Column 7: 'Buyer'
+2025-10-17 12:52:04,294 - INFO - Column 8: 'BEGARI JYOTHI'
+2025-10-17 12:52:04,294 - INFO - Column 9: 'Survey No./ Sub-Division No.'
+2025-10-17 12:52:04,314 - INFO - Column 11: 'Extent Transacted (Ac.Gts)'
+2025-10-17 12:52:04,321 - INFO - Column 12: '0.1000'
+2025-10-17 12:52:04,327 - INFO - Processing: 'Registered Document Details' -> 'Document No.'
+2025-10-17 12:52:04,343 - INFO - Processing: '3/2025' -> 'Tahsildar & Joint Registrar Office'
+2025-10-17 12:52:04,353 - INFO - Processing: 'Kotepally' -> 'Seller'
+2025-10-17 12:52:04,369 - INFO - Processing: 'BYAGARI CHANDRAIAH' -> 'Buyer'
+2025-10-17 12:52:04,369 - INFO - Processing: 'BEGARI JYOTHI' -> 'Survey No./ Sub-Division No.'
+2025-10-17 12:52:04,411 - INFO - Found 8 strong tags
+2025-10-17 12:52:04,511 - INFO - Final extracted data: {'Document_Number': '3/2025', 'Tahsildar_Joint_Registrar_Office': '', 'Seller': '', 'Buyer': '', 'Survey_No_Sub_Division_No': '', 'Extent_Transacted_Ac_Gts': '', 'Date_of_Registration': '03-Jan-2025', 'Scraped_At': '2025-10-17 12:52:04'}
+2025-10-17 12:52:04,515 - WARNING - No data found for document 3
+2025-10-17 12:52:04,515 - WARNING - No data to save
+2025-10-17 12:52:06,653 - INFO - Browser closed
+2025-10-17 15:17:03,969 - ERROR - Fatal error in scraper: EOF when reading a line
+2025-10-17 15:17:34,147 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 15:17:34,147 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 15:18:16,411 - INFO - Page loaded successfully
+2025-10-17 15:18:16,426 - INFO - Total input elements found: 107
+2025-10-17 15:18:16,519 - INFO - Input 0: id=capflag, name=capflag, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:18:16,593 - INFO - Input 1: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:18:16,656 - INFO - Input 2: id=getrdurl, name=getrdurl, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:18:16,717 - INFO - Input 3: id=resendStatus, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:18:16,798 - INFO - Input 4: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:18:16,873 - INFO - Input 5: id=mobileNumber, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:18:16,952 - INFO - Input 6: id=mobileotp, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:18:17,017 - INFO - Input 7: id=UserId, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:18:17,083 - INFO - Input 8: id=enrollmentId, name=enrollmentId, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:18:17,172 - INFO - Input 9: id=ccMobileNo, name=ccMobileNo, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:18:17,190 - INFO - Inputs with maxlength=6: 8
+2025-10-17 15:18:17,249 - INFO - Maxlength6 Input 0: id=passwordCitizen1, name=passwordCitizen1, type=password, displayed=False, enabled=True
+2025-10-17 15:18:17,319 - INFO - Maxlength6 Input 1: id=citizenEnterOtp, name=citizenEnterOtp, type=text, displayed=False, enabled=True
+2025-10-17 15:18:17,384 - INFO - Maxlength6 Input 2: id=pincode, name=pincode, type=text, displayed=False, enabled=True
+2025-10-17 15:18:17,441 - INFO - Maxlength6 Input 3: id=otp, name=, type=password, displayed=False, enabled=True
+2025-10-17 15:18:17,508 - INFO - Maxlength6 Input 4: id=userotp, name=userotp, type=password, displayed=False, enabled=True
+2025-10-17 15:18:17,573 - INFO - Maxlength6 Input 5: id=enterOTPId, name=, type=password, displayed=False, enabled=True
+2025-10-17 15:18:17,636 - INFO - Maxlength6 Input 6: id=otpdataIdNew, name=, type=password, displayed=False, enabled=True
+2025-10-17 15:18:17,702 - INFO - Maxlength6 Input 7: id=DocNo, name=DocNo, type=text, displayed=True, enabled=True
+2025-10-17 15:18:17,743 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 15:18:17,930 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 15:18:18,096 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 15:18:18,228 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 15:18:18,228 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 15:18:18,228 - INFO - Filling document number: 1
+2025-10-17 15:18:18,677 - INFO - Filling year: 2025
+2025-10-17 15:18:21,330 - INFO - Form filled for document 1/2025
+2025-10-17 15:19:21,349 - INFO - Found results container using selector: id = land_detail
+2025-10-17 15:19:21,371 - INFO - Found 13 column divs
+2025-10-17 15:19:21,387 - INFO - Column 0: 'Registered Document Details'
+2025-10-17 15:19:21,404 - INFO - Column 1: 'Document No.'
+2025-10-17 15:19:21,413 - INFO - Column 2: '1/2025'
+2025-10-17 15:19:21,420 - INFO - Column 3: 'Tahsildar & Joint Registrar Office'
+2025-10-17 15:19:21,438 - INFO - Column 4: 'Kotepally'
+2025-10-17 15:19:21,445 - INFO - Column 5: 'Seller'
+2025-10-17 15:19:21,462 - INFO - Column 6: 'RAMAVATH RAMESH NAYAK'
+2025-10-17 15:19:21,473 - INFO - Column 7: 'Buyer'
+2025-10-17 15:19:21,478 - INFO - Column 8: 'RAMAVATH PREM NAYAK'
+2025-10-17 15:19:21,497 - INFO - Column 9: 'Survey No./ Sub-Division No.'
+2025-10-17 15:19:21,503 - INFO - Column 10: '5/ఉ'
+2025-10-17 15:19:21,524 - INFO - Column 11: 'Extent Transacted (Ac.Gts)'
+2025-10-17 15:19:21,537 - INFO - Column 12: '1.0000'
+2025-10-17 15:19:21,571 - INFO - Set Document_Number: 1/2025
+2025-10-17 15:19:21,606 - INFO - Set Tahsildar_Joint_Registrar_Office: Kotepally
+2025-10-17 15:19:21,642 - INFO - Set Seller: RAMAVATH RAMESH NAYAK
+2025-10-17 15:19:21,680 - INFO - Set Buyer: RAMAVATH PREM NAYAK
+2025-10-17 15:19:21,712 - INFO - Set Survey_No_Sub_Division_No: 5/ఉ
+2025-10-17 15:19:21,744 - INFO - Set Extent_Transacted_Ac_Gts: 1.0000
+2025-10-17 15:19:21,822 - INFO - Found 8 strong tags
+2025-10-17 15:19:22,062 - INFO - Final extracted data: {'Document_Number': '1/2025', 'Tahsildar_Joint_Registrar_Office': 'Kotepally', 'Seller': 'RAMAVATH RAMESH NAYAK', 'Buyer': 'RAMAVATH PREM NAYAK', 'Survey_No_Sub_Division_No': '5/ఉ', 'Extent_Transacted_Ac_Gts': '1.0000', 'Date_of_Registration': '02-Jan-2025', 'Scraped_At': '2025-10-17 15:19:21'}
+2025-10-17 15:19:22,062 - INFO - Successfully extracted data for document 1
+2025-10-17 15:19:46,105 - INFO - Chrome WebDriver initialized successfully
+2025-10-17 15:19:46,105 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-17 15:19:50,013 - INFO - Page loaded successfully
+2025-10-17 15:19:50,024 - INFO - Total input elements found: 107
+2025-10-17 15:19:50,122 - INFO - Input 0: id=capflag, name=capflag, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:19:50,219 - INFO - Input 1: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:19:50,300 - INFO - Input 2: id=getrdurl, name=getrdurl, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:19:50,387 - INFO - Input 3: id=resendStatus, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:19:50,453 - INFO - Input 4: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:19:50,536 - INFO - Input 5: id=mobileNumber, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:19:50,616 - INFO - Input 6: id=mobileotp, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:19:50,686 - INFO - Input 7: id=UserId, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:19:50,753 - INFO - Input 8: id=enrollmentId, name=enrollmentId, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:19:50,807 - INFO - Input 9: id=ccMobileNo, name=ccMobileNo, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-17 15:19:50,840 - INFO - Inputs with maxlength=6: 8
+2025-10-17 15:19:50,901 - INFO - Maxlength6 Input 0: id=passwordCitizen1, name=passwordCitizen1, type=password, displayed=False, enabled=True
+2025-10-17 15:19:50,941 - INFO - Maxlength6 Input 1: id=citizenEnterOtp, name=citizenEnterOtp, type=text, displayed=False, enabled=True
+2025-10-17 15:19:50,994 - INFO - Maxlength6 Input 2: id=pincode, name=pincode, type=text, displayed=False, enabled=True
+2025-10-17 15:19:51,053 - INFO - Maxlength6 Input 3: id=otp, name=, type=password, displayed=False, enabled=True
+2025-10-17 15:19:51,094 - INFO - Maxlength6 Input 4: id=userotp, name=userotp, type=password, displayed=False, enabled=True
+2025-10-17 15:19:51,140 - INFO - Maxlength6 Input 5: id=enterOTPId, name=, type=password, displayed=False, enabled=True
+2025-10-17 15:19:51,201 - INFO - Maxlength6 Input 6: id=otpdataIdNew, name=, type=password, displayed=False, enabled=True
+2025-10-17 15:19:51,257 - INFO - Maxlength6 Input 7: id=DocNo, name=DocNo, type=text, displayed=True, enabled=True
+2025-10-17 15:19:51,288 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 15:19:51,434 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 15:19:51,566 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 15:19:51,653 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 15:19:51,656 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 15:19:51,656 - INFO - Filling document number: 1
+2025-10-17 15:19:52,089 - INFO - Filling year: 2025
+2025-10-17 15:19:54,662 - INFO - Form filled for document 1/2025
+2025-10-17 15:20:10,975 - INFO - Found results container using selector: id = land_detail
+2025-10-17 15:20:10,995 - INFO - Found 13 column divs
+2025-10-17 15:20:11,019 - INFO - Column 0: 'Registered Document Details'
+2025-10-17 15:20:11,031 - INFO - Column 1: 'Document No.'
+2025-10-17 15:20:11,042 - INFO - Column 2: '1/2025'
+2025-10-17 15:20:11,055 - INFO - Column 3: 'Tahsildar & Joint Registrar Office'
+2025-10-17 15:20:11,069 - INFO - Column 4: 'Kotepally'
+2025-10-17 15:20:11,080 - INFO - Column 5: 'Seller'
+2025-10-17 15:20:11,094 - INFO - Column 6: 'RAMAVATH RAMESH NAYAK'
+2025-10-17 15:20:11,107 - INFO - Column 7: 'Buyer'
+2025-10-17 15:20:11,122 - INFO - Column 8: 'RAMAVATH PREM NAYAK'
+2025-10-17 15:20:11,130 - INFO - Column 9: 'Survey No./ Sub-Division No.'
+2025-10-17 15:20:11,149 - INFO - Column 10: '5/ఉ'
+2025-10-17 15:20:11,158 - INFO - Column 11: 'Extent Transacted (Ac.Gts)'
+2025-10-17 15:20:11,175 - INFO - Column 12: '1.0000'
+2025-10-17 15:20:11,219 - INFO - Set Document_Number: 1/2025
+2025-10-17 15:20:11,257 - INFO - Set Tahsildar_Joint_Registrar_Office: Kotepally
+2025-10-17 15:20:11,287 - INFO - Set Seller: RAMAVATH RAMESH NAYAK
+2025-10-17 15:20:11,323 - INFO - Set Buyer: RAMAVATH PREM NAYAK
+2025-10-17 15:20:11,360 - INFO - Set Survey_No_Sub_Division_No: 5/ఉ
+2025-10-17 15:20:11,394 - INFO - Set Extent_Transacted_Ac_Gts: 1.0000
+2025-10-17 15:20:11,453 - INFO - Found 8 strong tags
+2025-10-17 15:20:11,697 - INFO - Final extracted data: {'Document_Number': '1/2025', 'Tahsildar_Joint_Registrar_Office': 'Kotepally', 'Seller': 'RAMAVATH RAMESH NAYAK', 'Buyer': 'RAMAVATH PREM NAYAK', 'Survey_No_Sub_Division_No': '5/ఉ', 'Extent_Transacted_Ac_Gts': '1.0000', 'Date_of_Registration': '02-Jan-2025', 'Scraped_At': '2025-10-17 15:20:10'}
+2025-10-17 15:20:11,697 - INFO - Successfully extracted data for document 1
+2025-10-17 15:20:11,754 - WARNING - Could not reset form: Message: element not interactable
+  (Session info: chrome=141.0.7390.67)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ae6ce9e5+80021]
+	GetHandleVerifier [0x0x7ff7ae6cea40+80112]
+	(No symbol) [0x0x7ff7ae450425]
+	(No symbol) [0x0x7ff7ae4a9dc3]
+	(No symbol) [0x0x7ff7ae49b7c8]
+	(No symbol) [0x0x7ff7ae4d122a]
+	(No symbol) [0x0x7ff7ae49b056]
+	(No symbol) [0x0x7ff7ae4d1440]
+	(No symbol) [0x0x7ff7ae4f968a]
+	(No symbol) [0x0x7ff7ae4d1003]
+	(No symbol) [0x0x7ff7ae4995d1]
+	(No symbol) [0x0x7ff7ae49a3f3]
+	GetHandleVerifier [0x0x7ff7ae98dd8d+2960445]
+	GetHandleVerifier [0x0x7ff7ae98804a+2936570]
+	GetHandleVerifier [0x0x7ff7ae9a8a87+3070263]
+	GetHandleVerifier [0x0x7ff7ae6e84ce+185214]
+	GetHandleVerifier [0x0x7ff7ae6eff1f+216527]
+	GetHandleVerifier [0x0x7ff7ae6d7c24+117460]
+	GetHandleVerifier [0x0x7ff7ae6d7ddf+117903]
+	GetHandleVerifier [0x0x7ff7ae6bdcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-17 15:20:13,774 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-17 15:20:13,931 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-17 15:20:14,066 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-17 15:20:14,168 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-17 15:20:14,168 - INFO - Using Strategy 4 with 2 fields
+2025-10-17 15:20:14,168 - INFO - Filling document number: 2
+2025-10-17 15:20:14,609 - INFO - Filling year: 2025
+2025-10-17 15:20:17,211 - INFO - Form filled for document 2/2025
+2025-10-17 15:20:36,428 - INFO - Found results container using selector: id = land_detail
+2025-10-17 15:20:36,438 - INFO - Found 13 column divs
+2025-10-17 15:20:36,451 - INFO - Column 0: 'Registered Document Details'
+2025-10-17 15:20:36,467 - INFO - Column 1: 'Document No.'
+2025-10-17 15:20:36,475 - INFO - Column 2: '2/2025'
+2025-10-17 15:20:36,491 - INFO - Column 3: 'Tahsildar & Joint Registrar Office'
+2025-10-17 15:20:36,500 - INFO - Column 4: 'Kotepally'
+2025-10-17 15:20:36,517 - INFO - Column 5: 'Principal'
+2025-10-17 15:20:36,522 - INFO - Column 6: 'RAVI KIRAN NAVATH'
+2025-10-17 15:20:36,538 - INFO - Column 7: 'Attorney'
+2025-10-17 15:20:36,551 - INFO - Column 8: 'NAVATHU SRINIVAS'
+2025-10-17 15:20:36,562 - INFO - Column 9: 'Survey No./ Sub-Division No.'
+2025-10-17 15:20:36,572 - INFO - Column 10: '100/3/2'
+2025-10-17 15:20:36,585 - INFO - Column 11: 'Extent Transacted (Ac.Gts)'
+2025-10-17 15:20:36,595 - INFO - Column 12: '1.2000'
+2025-10-17 15:20:36,627 - INFO - Set Document_Number: 2/2025
+2025-10-17 15:20:36,671 - INFO - Set Tahsildar_Joint_Registrar_Office: Kotepally
+2025-10-17 15:20:36,712 - INFO - Set Seller (Principal): RAVI KIRAN NAVATH
+2025-10-17 15:20:36,754 - INFO - Set Buyer (Attorney): NAVATHU SRINIVAS
+2025-10-17 15:20:36,802 - INFO - Set Survey_No_Sub_Division_No: 100/3/2
+2025-10-17 15:20:36,842 - INFO - Set Extent_Transacted_Ac_Gts: 1.2000
+2025-10-17 15:20:36,909 - INFO - Found 8 strong tags
+2025-10-17 15:20:37,115 - INFO - Final extracted data: {'Document_Number': '2/2025', 'Tahsildar_Joint_Registrar_Office': 'Kotepally', 'Seller': 'RAVI KIRAN NAVATH', 'Buyer': 'NAVATHU SRINIVAS', 'Survey_No_Sub_Division_No': '100/3/2', 'Extent_Transacted_Ac_Gts': '1.2000', 'Date_of_Registration': '03-Jan-2025', 'Scraped_At': '2025-10-17 15:20:36'}
+2025-10-17 15:20:37,119 - INFO - Successfully extracted data for document 2
+2025-10-17 15:20:38,941 - INFO - Data saved to bhubharati_documents_20251017_152037.xlsx
+2025-10-17 15:20:41,101 - INFO - Browser closed
+2025-10-18 09:59:48,997 - INFO - Chrome WebDriver initialized successfully
+2025-10-18 09:59:48,997 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-18 09:59:53,018 - INFO - Page loaded successfully
+2025-10-18 09:59:53,082 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-18 09:59:53,315 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-18 09:59:53,430 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-18 09:59:53,563 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-18 09:59:53,563 - INFO - Using Strategy 4 with 2 fields
+2025-10-18 09:59:53,563 - INFO - Filling document number: 3
+2025-10-18 09:59:54,068 - INFO - Filling year: 2025
+2025-10-18 09:59:56,856 - INFO - Form filled for document 3/2025
+2025-10-18 10:00:13,492 - INFO - Found results container using selector: id = land_detail
+2025-10-18 10:00:13,519 - INFO - Found 13 column divs
+2025-10-18 10:00:13,542 - INFO - Column 0: 'Registered Document Details'
+2025-10-18 10:00:13,552 - INFO - Column 1: 'Document No.'
+2025-10-18 10:00:13,569 - INFO - Column 2: '3/2025'
+2025-10-18 10:00:13,602 - INFO - Column 3: 'Tahsildar & Joint Registrar Office'
+2025-10-18 10:00:13,613 - INFO - Column 4: 'Kotepally'
+2025-10-18 10:00:13,635 - INFO - Column 5: 'Seller'
+2025-10-18 10:00:13,653 - INFO - Column 6: 'BYAGARI CHANDRAIAH'
+2025-10-18 10:00:13,667 - INFO - Column 7: 'Buyer'
+2025-10-18 10:00:13,686 - INFO - Column 8: 'BEGARI JYOTHI'
+2025-10-18 10:00:13,706 - INFO - Column 9: 'Survey No./ Sub-Division No.'
+2025-10-18 10:00:13,731 - INFO - Column 10: '165/అ/అ/1/1/2'
+2025-10-18 10:00:13,746 - INFO - Column 11: 'Extent Transacted (Ac.Gts)'
+2025-10-18 10:00:13,763 - INFO - Column 12: '0.1000'
+2025-10-18 10:00:13,813 - INFO - Set Document_Number: 3/2025
+2025-10-18 10:00:13,847 - INFO - Set Tahsildar_Joint_Registrar_Office: Kotepally
+2025-10-18 10:00:13,885 - INFO - Set Seller: BYAGARI CHANDRAIAH
+2025-10-18 10:00:13,920 - INFO - Set Buyer: BEGARI JYOTHI
+2025-10-18 10:00:13,955 - INFO - Set Survey_No_Sub_Division_No: 165/అ/అ/1/1/2
+2025-10-18 10:00:13,991 - INFO - Set Extent_Transacted_Ac_Gts: 0.1000
+2025-10-18 10:00:14,049 - INFO - Found 8 strong tags
+2025-10-18 10:00:14,238 - INFO - Final extracted data: {'Document_Number': '3/2025', 'Tahsildar_Joint_Registrar_Office': 'Kotepally', 'Seller': 'BYAGARI CHANDRAIAH', 'Buyer': 'BEGARI JYOTHI', 'Survey_No_Sub_Division_No': '165/అ/అ/1/1/2', 'Extent_Transacted_Ac_Gts': '0.1000', 'Date_of_Registration': '03-Jan-2025', 'Scraped_At': '2025-10-18 10:00:13'}
+2025-10-18 10:00:14,238 - INFO - Successfully extracted data for document 3
+2025-10-18 10:00:14,284 - WARNING - Could not reset form: Message: element not interactable
+  (Session info: chrome=141.0.7390.107)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6473ae9e5+80021]
+	GetHandleVerifier [0x0x7ff6473aea40+80112]
+	(No symbol) [0x0x7ff647130425]
+	(No symbol) [0x0x7ff647189dc3]
+	(No symbol) [0x0x7ff64717b7c8]
+	(No symbol) [0x0x7ff6471b122a]
+	(No symbol) [0x0x7ff64717b056]
+	(No symbol) [0x0x7ff6471b1440]
+	(No symbol) [0x0x7ff6471d968a]
+	(No symbol) [0x0x7ff6471b1003]
+	(No symbol) [0x0x7ff6471795d1]
+	(No symbol) [0x0x7ff64717a3f3]
+	GetHandleVerifier [0x0x7ff64766dd8d+2960445]
+	GetHandleVerifier [0x0x7ff64766804a+2936570]
+	GetHandleVerifier [0x0x7ff647688a87+3070263]
+	GetHandleVerifier [0x0x7ff6473c84ce+185214]
+	GetHandleVerifier [0x0x7ff6473cff1f+216527]
+	GetHandleVerifier [0x0x7ff6473b7c24+117460]
+	GetHandleVerifier [0x0x7ff6473b7ddf+117903]
+	GetHandleVerifier [0x0x7ff64739dcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-18 10:00:16,307 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-18 10:00:16,503 - INFO - Found visible input: id=DocNo, name=DocNo
+2025-10-18 10:00:16,503 - INFO - Strategy 2: Found 1 visible input fields before district dropdown
+2025-10-18 10:00:16,625 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-18 10:00:16,740 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-18 10:00:16,740 - INFO - Using Strategy 4 with 2 fields
+2025-10-18 10:00:16,740 - INFO - Filling document number: 4
+2025-10-18 10:00:17,141 - INFO - Filling year: 2025
+2025-10-18 10:00:19,767 - INFO - Form filled for document 4/2025
+2025-10-18 10:00:31,878 - INFO - Found results container using selector: id = land_detail
+2025-10-18 10:00:31,885 - INFO - Found 13 column divs
+2025-10-18 10:00:31,902 - INFO - Column 0: 'Registered Document Details'
+2025-10-18 10:00:31,912 - INFO - Column 1: 'Document No.'
+2025-10-18 10:00:31,915 - INFO - Column 2: '4/2025'
+2025-10-18 10:00:31,937 - INFO - Column 3: 'Tahsildar & Joint Registrar Office'
+2025-10-18 10:00:31,946 - INFO - Column 4: 'Kotepally'
+2025-10-18 10:00:31,948 - INFO - Column 5: 'Seller'
+2025-10-18 10:00:31,959 - INFO - Column 6: 'KAVALI BALAIAH'
+2025-10-18 10:00:31,974 - INFO - Column 7: 'Buyer'
+2025-10-18 10:00:31,983 - INFO - Column 8: 'RAJYAM SHIVA KUMAR'
+2025-10-18 10:00:31,983 - INFO - Column 9: 'Survey No./ Sub-Division No.'
+2025-10-18 10:00:32,004 - INFO - Column 10: '36/2/2/1'
+2025-10-18 10:00:32,013 - INFO - Column 11: 'Extent Transacted (Ac.Gts)'
+2025-10-18 10:00:32,015 - INFO - Column 12: '1.0000'
+2025-10-18 10:00:32,057 - INFO - Set Document_Number: 4/2025
+2025-10-18 10:00:32,081 - INFO - Set Tahsildar_Joint_Registrar_Office: Kotepally
+2025-10-18 10:00:32,130 - INFO - Set Seller: KAVALI BALAIAH
+2025-10-18 10:00:32,171 - INFO - Set Buyer: RAJYAM SHIVA KUMAR
+2025-10-18 10:00:32,203 - INFO - Set Survey_No_Sub_Division_No: 36/2/2/1
+2025-10-18 10:00:32,244 - INFO - Set Extent_Transacted_Ac_Gts: 1.0000
+2025-10-18 10:00:32,296 - INFO - Found 8 strong tags
+2025-10-18 10:00:32,458 - INFO - Final extracted data: {'Document_Number': '4/2025', 'Tahsildar_Joint_Registrar_Office': 'Kotepally', 'Seller': 'KAVALI BALAIAH', 'Buyer': 'RAJYAM SHIVA KUMAR', 'Survey_No_Sub_Division_No': '36/2/2/1', 'Extent_Transacted_Ac_Gts': '1.0000', 'Date_of_Registration': '03-Jan-2025', 'Scraped_At': '2025-10-18 10:00:31'}
+2025-10-18 10:00:32,474 - INFO - Successfully extracted data for document 4
+2025-10-18 10:00:32,923 - INFO - Data saved to bhubharati_documents_20251018_100032.xlsx
+2025-10-18 10:00:35,107 - INFO - Browser closed
+2025-10-18 10:56:01,290 - INFO - Chrome WebDriver initialized successfully
+2025-10-18 10:56:01,290 - INFO - Navigating to: https://bhubharati.telangana.gov.in/RegDocumentDetails
+2025-10-18 10:56:04,079 - INFO - Page loaded successfully
+2025-10-18 10:56:04,147 - INFO - Total input elements found: 107
+2025-10-18 10:56:04,610 - INFO - Input 0: id=capflag, name=capflag, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-18 10:56:04,825 - INFO - Input 1: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-18 10:56:05,050 - INFO - Input 2: id=getrdurl, name=getrdurl, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-18 10:56:05,260 - INFO - Input 3: id=resendStatus, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-18 10:56:05,446 - INFO - Input 4: id=currentLang, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-18 10:56:05,650 - INFO - Input 5: id=mobileNumber, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-18 10:56:05,840 - INFO - Input 6: id=mobileotp, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-18 10:56:06,034 - INFO - Input 7: id=UserId, name=, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-18 10:56:06,214 - INFO - Input 8: id=enrollmentId, name=enrollmentId, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-18 10:56:06,402 - INFO - Input 9: id=ccMobileNo, name=ccMobileNo, type=hidden, maxlength=None, displayed=False, enabled=True
+2025-10-18 10:56:06,436 - INFO - Inputs with maxlength=6: 8
+2025-10-18 10:56:06,545 - INFO - Maxlength6 Input 0: id=passwordCitizen1, name=passwordCitizen1, type=password, displayed=False, enabled=True
+2025-10-18 10:56:06,658 - INFO - Maxlength6 Input 1: id=citizenEnterOtp, name=citizenEnterOtp, type=text, displayed=False, enabled=True
+2025-10-18 10:56:06,780 - INFO - Maxlength6 Input 2: id=pincode, name=pincode, type=text, displayed=False, enabled=True
+2025-10-18 10:56:06,900 - INFO - Maxlength6 Input 3: id=otp, name=, type=password, displayed=False, enabled=True
+2025-10-18 10:56:07,030 - INFO - Maxlength6 Input 4: id=userotp, name=userotp, type=password, displayed=False, enabled=True
+2025-10-18 10:56:07,160 - INFO - Maxlength6 Input 5: id=enterOTPId, name=, type=password, displayed=False, enabled=True
+2025-10-18 10:56:07,303 - INFO - Maxlength6 Input 6: id=otpdataIdNew, name=, type=password, displayed=False, enabled=True
+2025-10-18 10:56:07,460 - INFO - Maxlength6 Input 7: id=DocNo, name=DocNo, type=text, displayed=True, enabled=True
+2025-10-18 10:56:07,533 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-18 10:56:07,988 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-18 10:56:08,282 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-18 10:56:08,566 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-18 10:56:08,566 - INFO - Using Strategy 4 with 2 fields
+2025-10-18 10:56:08,566 - INFO - Filling document number: 1
+2025-10-18 10:56:09,320 - INFO - Filling year: 2025
+2025-10-18 10:56:12,497 - INFO - Form filled for document 1/2025
+2025-10-18 10:56:43,290 - INFO - Found results container using selector: id = land_detail
+2025-10-18 10:56:43,363 - INFO - Found 13 column divs
+2025-10-18 10:56:43,414 - INFO - Column 0: 'Registered Document Details'
+2025-10-18 10:56:43,447 - INFO - Column 1: 'Document No.'
+2025-10-18 10:56:43,491 - INFO - Column 2: '1/2025'
+2025-10-18 10:56:43,523 - INFO - Column 3: 'Tahsildar & Joint Registrar Office'
+2025-10-18 10:56:43,552 - INFO - Column 4: 'Kotepally'
+2025-10-18 10:56:43,590 - INFO - Column 5: 'Seller'
+2025-10-18 10:56:43,623 - INFO - Column 6: 'RAMAVATH RAMESH NAYAK'
+2025-10-18 10:56:43,670 - INFO - Column 7: 'Buyer'
+2025-10-18 10:56:43,698 - INFO - Column 8: 'RAMAVATH PREM NAYAK'
+2025-10-18 10:56:43,727 - INFO - Column 9: 'Survey No./ Sub-Division No.'
+2025-10-18 10:56:43,763 - INFO - Column 10: '5/ఉ'
+2025-10-18 10:56:43,792 - INFO - Column 11: 'Extent Transacted (Ac.Gts)'
+2025-10-18 10:56:43,817 - INFO - Column 12: '1.0000'
+2025-10-18 10:56:43,900 - INFO - Set Document_Number: 1/2025
+2025-10-18 10:56:43,980 - INFO - Set Tahsildar_Joint_Registrar_Office: Kotepally
+2025-10-18 10:56:44,052 - INFO - Set Seller: RAMAVATH RAMESH NAYAK
+2025-10-18 10:56:44,130 - INFO - Set Buyer: RAMAVATH PREM NAYAK
+2025-10-18 10:56:44,202 - INFO - Set Survey_No_Sub_Division_No: 5/ఉ
+2025-10-18 10:56:44,280 - INFO - Set Extent_Transacted_Ac_Gts: 1.0000
+2025-10-18 10:56:44,413 - INFO - Found 8 strong tags
+2025-10-18 10:56:44,913 - INFO - Final extracted data: {'Document_Number': '1/2025', 'Tahsildar_Joint_Registrar_Office': 'Kotepally', 'Seller': 'RAMAVATH RAMESH NAYAK', 'Buyer': 'RAMAVATH PREM NAYAK', 'Survey_No_Sub_Division_No': '5/ఉ', 'Extent_Transacted_Ac_Gts': '1.0000', 'Date_of_Registration': '02-Jan-2025', 'Scraped_At': '2025-10-18 10:56:43'}
+2025-10-18 10:56:44,913 - INFO - Successfully extracted data for document 1
+2025-10-18 10:56:45,027 - WARNING - Could not reset form: Message: element not interactable
+  (Session info: chrome=141.0.7390.107)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6473ae9e5+80021]
+	GetHandleVerifier [0x0x7ff6473aea40+80112]
+	(No symbol) [0x0x7ff647130425]
+	(No symbol) [0x0x7ff647189dc3]
+	(No symbol) [0x0x7ff64717b7c8]
+	(No symbol) [0x0x7ff6471b122a]
+	(No symbol) [0x0x7ff64717b056]
+	(No symbol) [0x0x7ff6471b1440]
+	(No symbol) [0x0x7ff6471d968a]
+	(No symbol) [0x0x7ff6471b1003]
+	(No symbol) [0x0x7ff6471795d1]
+	(No symbol) [0x0x7ff64717a3f3]
+	GetHandleVerifier [0x0x7ff64766dd8d+2960445]
+	GetHandleVerifier [0x0x7ff64766804a+2936570]
+	GetHandleVerifier [0x0x7ff647688a87+3070263]
+	GetHandleVerifier [0x0x7ff6473c84ce+185214]
+	GetHandleVerifier [0x0x7ff6473cff1f+216527]
+	GetHandleVerifier [0x0x7ff6473b7c24+117460]
+	GetHandleVerifier [0x0x7ff6473b7ddf+117903]
+	GetHandleVerifier [0x0x7ff64739dcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-18 10:56:47,096 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-18 10:56:47,512 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-18 10:56:47,800 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-18 10:56:48,020 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-18 10:56:48,020 - INFO - Using Strategy 4 with 2 fields
+2025-10-18 10:56:48,020 - INFO - Filling document number: 2
+2025-10-18 10:56:48,611 - INFO - Filling year: 2025
+2025-10-18 10:56:51,703 - INFO - Form filled for document 2/2025
+2025-10-18 10:57:08,500 - INFO - Found results container using selector: id = land_detail
+2025-10-18 10:57:08,520 - INFO - Found 13 column divs
+2025-10-18 10:57:08,546 - INFO - Column 0: 'Registered Document Details'
+2025-10-18 10:57:08,571 - INFO - Column 1: 'Document No.'
+2025-10-18 10:57:08,605 - INFO - Column 2: '2/2025'
+2025-10-18 10:57:08,644 - INFO - Column 3: 'Tahsildar & Joint Registrar Office'
+2025-10-18 10:57:08,674 - INFO - Column 4: 'Kotepally'
+2025-10-18 10:57:08,696 - INFO - Column 5: 'Principal'
+2025-10-18 10:57:08,725 - INFO - Column 6: 'RAVI KIRAN NAVATH'
+2025-10-18 10:57:08,755 - INFO - Column 7: 'Attorney'
+2025-10-18 10:57:08,787 - INFO - Column 8: 'NAVATHU SRINIVAS'
+2025-10-18 10:57:08,813 - INFO - Column 9: 'Survey No./ Sub-Division No.'
+2025-10-18 10:57:08,840 - INFO - Column 10: '100/3/2'
+2025-10-18 10:57:08,862 - INFO - Column 11: 'Extent Transacted (Ac.Gts)'
+2025-10-18 10:57:08,896 - INFO - Column 12: '1.2000'
+2025-10-18 10:57:08,970 - INFO - Set Document_Number: 2/2025
+2025-10-18 10:57:09,060 - INFO - Set Tahsildar_Joint_Registrar_Office: Kotepally
+2025-10-18 10:57:09,130 - INFO - Set Seller (Principal): RAVI KIRAN NAVATH
+2025-10-18 10:57:09,206 - INFO - Set Buyer (Attorney): NAVATHU SRINIVAS
+2025-10-18 10:57:09,290 - INFO - Set Survey_No_Sub_Division_No: 100/3/2
+2025-10-18 10:57:09,367 - INFO - Set Extent_Transacted_Ac_Gts: 1.2000
+2025-10-18 10:57:09,495 - INFO - Found 8 strong tags
+2025-10-18 10:57:09,970 - INFO - Final extracted data: {'Document_Number': '2/2025', 'Tahsildar_Joint_Registrar_Office': 'Kotepally', 'Seller': 'RAVI KIRAN NAVATH', 'Buyer': 'NAVATHU SRINIVAS', 'Survey_No_Sub_Division_No': '100/3/2', 'Extent_Transacted_Ac_Gts': '1.2000', 'Date_of_Registration': '03-Jan-2025', 'Scraped_At': '2025-10-18 10:57:08'}
+2025-10-18 10:57:09,970 - INFO - Successfully extracted data for document 2
+2025-10-18 10:57:10,050 - WARNING - Could not reset form: Message: element not interactable
+  (Session info: chrome=141.0.7390.107)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6473ae9e5+80021]
+	GetHandleVerifier [0x0x7ff6473aea40+80112]
+	(No symbol) [0x0x7ff647130425]
+	(No symbol) [0x0x7ff647189dc3]
+	(No symbol) [0x0x7ff64717b7c8]
+	(No symbol) [0x0x7ff6471b122a]
+	(No symbol) [0x0x7ff64717b056]
+	(No symbol) [0x0x7ff6471b1440]
+	(No symbol) [0x0x7ff6471d968a]
+	(No symbol) [0x0x7ff6471b1003]
+	(No symbol) [0x0x7ff6471795d1]
+	(No symbol) [0x0x7ff64717a3f3]
+	GetHandleVerifier [0x0x7ff64766dd8d+2960445]
+	GetHandleVerifier [0x0x7ff64766804a+2936570]
+	GetHandleVerifier [0x0x7ff647688a87+3070263]
+	GetHandleVerifier [0x0x7ff6473c84ce+185214]
+	GetHandleVerifier [0x0x7ff6473cff1f+216527]
+	GetHandleVerifier [0x0x7ff6473b7c24+117460]
+	GetHandleVerifier [0x0x7ff6473b7ddf+117903]
+	GetHandleVerifier [0x0x7ff64739dcb8+11112]
+	BaseThreadInitThunk [0x0x7fff1f59e8d7+23]
+	RtlUserThreadStart [0x0x7fff2128c53c+44]
+
+2025-10-18 10:57:12,115 - INFO - Strategy 1: Found 1 input fields in document row
+2025-10-18 10:57:12,460 - INFO - Strategy 2: Found 0 visible input fields before district dropdown
+2025-10-18 10:57:12,725 - INFO - Strategy 3: Found 1 visible input fields with maxlength=6
+2025-10-18 10:57:12,920 - INFO - Strategy 4: Found year field using selector: //input[contains(@name, 'year')]
+2025-10-18 10:57:12,920 - INFO - Using Strategy 4 with 2 fields
+2025-10-18 10:57:12,920 - INFO - Filling document number: 3
+2025-10-18 10:57:13,497 - INFO - Filling year: 2025
+2025-10-18 10:57:16,454 - INFO - Form filled for document 3/2025
+2025-10-18 10:57:27,565 - INFO - Found results container using selector: id = land_detail
+2025-10-18 10:57:27,590 - INFO - Found 13 column divs
+2025-10-18 10:57:27,630 - INFO - Column 0: 'Registered Document Details'
+2025-10-18 10:57:27,653 - INFO - Column 1: 'Document No.'
+2025-10-18 10:57:27,680 - INFO - Column 2: '3/2025'
+2025-10-18 10:57:27,700 - INFO - Column 3: 'Tahsildar & Joint Registrar Office'
+2025-10-18 10:57:27,737 - INFO - Column 4: 'Kotepally'
+2025-10-18 10:57:27,766 - INFO - Column 5: 'Seller'
+2025-10-18 10:57:27,790 - INFO - Column 6: 'BYAGARI CHANDRAIAH'
+2025-10-18 10:57:27,820 - INFO - Column 7: 'Buyer'
+2025-10-18 10:57:27,851 - INFO - Column 8: 'BEGARI JYOTHI'
+2025-10-18 10:57:27,883 - INFO - Column 9: 'Survey No./ Sub-Division No.'
+2025-10-18 10:57:27,911 - INFO - Column 10: '165/అ/అ/1/1/2'
+2025-10-18 10:57:27,933 - INFO - Column 11: 'Extent Transacted (Ac.Gts)'
+2025-10-18 10:57:27,967 - INFO - Column 12: '0.1000'
+2025-10-18 10:57:28,046 - INFO - Set Document_Number: 3/2025
+2025-10-18 10:57:28,126 - INFO - Set Tahsildar_Joint_Registrar_Office: Kotepally
+2025-10-18 10:57:28,204 - INFO - Set Seller: BYAGARI CHANDRAIAH
+2025-10-18 10:57:28,273 - INFO - Set Buyer: BEGARI JYOTHI
+2025-10-18 10:57:28,356 - INFO - Set Survey_No_Sub_Division_No: 165/అ/అ/1/1/2
+2025-10-18 10:57:28,434 - INFO - Set Extent_Transacted_Ac_Gts: 0.1000
+2025-10-18 10:57:28,552 - INFO - Found 8 strong tags
+2025-10-18 10:57:29,003 - INFO - Final extracted data: {'Document_Number': '3/2025', 'Tahsildar_Joint_Registrar_Office': 'Kotepally', 'Seller': 'BYAGARI CHANDRAIAH', 'Buyer': 'BEGARI JYOTHI', 'Survey_No_Sub_Division_No': '165/అ/అ/1/1/2', 'Extent_Transacted_Ac_Gts': '0.1000', 'Date_of_Registration': '03-Jan-2025', 'Scraped_At': '2025-10-18 10:57:27'}
+2025-10-18 10:57:29,004 - INFO - Successfully extracted data for document 3
+2025-10-18 10:57:34,816 - INFO - Data saved to bhubharati_documents_20251018_105729.xlsx
+2025-10-18 10:57:37,118 - INFO - Browser closed
